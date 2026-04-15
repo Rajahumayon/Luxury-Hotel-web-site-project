@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Luxury Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo">Luxury Hotel</h2>
+  <ul>
+    <li onclick="showSection('home')">Home</li>
+    <li onclick="showSection('services')">Services</li>
+    <li onclick="showSection('about')">About</li>
+    <li onclick="showSection('contact')">Contact</li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<div class="section active" id="home">
+  <div class="hero">
+    <h1 class="animate-text">Welcome to Luxury Hotel</h1>
+    <p class="fade-in">Experience comfort, elegance & world-class hospitality</p>
+
+    <div class="btn-group">
+      <button onclick="showLogin()" class="btn glow">Login</button>
+      <button onclick="showSignup()" class="btn outline">Sign Up</button>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<div class="section" id="services">
+  <h1 class="title">Our Premium Services</h1>
+
+  <div class="card-container">
+
+    <div class="card">
+      <h3>🏨 Luxury Rooms</h3>
+      <p>Premium comfort with modern interiors.</p>
+    </div>
+
+    <div class="card">
+      <h3>🛎 24/7 Room Service</h3>
+      <p>Always available for your needs.</p>
+    </div>
+
+    <div class="card">
+      <h3>🏊 Swimming Pool</h3>
+      <p>Relax in crystal clear water.</p>
+    </div>
+
+    <div class="card">
+      <h3>💪 Gym & Spa</h3>
+      <p>Fitness and relaxation combined.</p>
+    </div>
+
+    <div class="card">
+      <h3>📶 Free WiFi</h3>
+      <p>High-speed internet everywhere.</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+  <h1 class="title">About Us</h1>
+  <p class="box">
+    Luxury Hotel is a 5-star experience provider offering world-class hospitality,
+    comfort, and unforgettable stays for our guests.
+  </p>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+  <h1 class="title">Contact Us</h1>
+  <div class="box">
+    <p>Email: luxuryhotel@gmail.com</p>
+    <p>Phone: +92 300 1234567</p>
+    <p>Location: Pakistan</p>
+  </div>
+</div>
+
+<!-- LOGIN -->
+<div class="form-container" id="login">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <select id="role">
+    <option value="user">User</option>
+    <option value="admin">Admin</option>
+  </select>
+  <button onclick="login()">Login</button>
+  <button onclick="goHome()" class="back">Back</button>
+</div>
+
+<!-- SIGNUP -->
+<div class="form-container" id="signup">
+  <h2>Create Account</h2>
+  <input type="text" id="newUser" placeholder="Username">
+  <input type="password" id="newPass" placeholder="Password">
+  <button onclick="register()">Register</button>
+  <button onclick="goHome()" class="back">Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
